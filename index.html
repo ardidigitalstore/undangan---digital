@@ -1,0 +1,283 @@
+Enter file contents here
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wedding of Reza & Fuzi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4eee4;
+  color: #4b3b2b;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.cover {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background:
+    linear-gradient(#241b1677,#241b1677),
+    url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200');
+  background-size: cover;
+  background-position: center;
+  color: #fff4df;
+}
+
+.cover p {
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.cover h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 65px;
+  font-weight: 400;
+  margin: 25px 0;
+}
+
+.cover button {
+  padding: 13px 28px;
+  margin-top: 30px;
+  background: #c5a46d;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 13px;
+}
+
+section {
+  padding: 65px 22px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin: 20px 0;
+  color: #9b7746;
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  color: #a78351;
+}
+
+.line {
+  width: 65px;
+  height: 1px;
+  background: #b99a68;
+  margin: 20px auto;
+}
+
+.profile {
+  margin: 35px auto;
+}
+
+.profile h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin: 10px;
+}
+
+.details {
+  background: #e9dfcf;
+  border-radius: 15px;
+  padding: 25px 15px;
+  margin: 25px auto;
+  max-width: 400px;
+}
+
+.details p {
+  line-height: 2;
+  font-size: 14px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.countdown div {
+  background: #a78351;
+  color: white;
+  padding: 13px;
+  border-radius: 9px;
+  min-width: 65px;
+}
+
+.countdown strong {
+  display: block;
+  font-size: 22px;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 12px;
+  margin: 10px;
+}
+
+.action {
+  display: inline-block;
+  background: #a78351;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+footer {
+  background: #49392d;
+  color: #f5e8d3;
+  padding: 40px 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="cover" id="cover">
+  <p>THE WEDDING OF</p>
+  <h1>Reza & Fuzi</h1>
+  <p>[HARI, TANGGAL PERNIKAHAN]</p>
+  <button onclick="openInvitation()">
+    Buka Undangan
+  </button>
+</div>
+
+<main id="invitation" style="display:none">
+
+<section>
+  <p class="script">Assalamu'alaikum</p>
+  <h2>Dengan Memohon Rahmat Allah SWT</h2>
+  <div class="line"></div>
+  <p>
+    Dengan penuh rasa syukur, kami bermaksud
+    mengundang Bapak/Ibu/Saudara/i untuk
+    menghadiri pernikahan kami.
+  </p>
+</section>
+
+<section>
+  <p class="script">The Bride & Groom</p>
+
+  <div class="profile">
+    <h3>Reza</h3>
+    <p>Putra dari Bapak [Nama Ayah]</p>
+    <p>& Ibu [Nama Ibu]</p>
+  </div>
+
+  <p class="script">&</p>
+
+  <div class="profile">
+    <h3>Fuzi</h3>
+    <p>Putri dari Bapak [Nama Ayah]</p>
+    <p>& Ibu [Nama Ibu]</p>
+  </div>
+</section>
+
+<section>
+  <p class="script">Save The Date</p>
+  <h2>Hari Bahagia Kami</h2>
+
+  <div class="countdown">
+    <div><strong id="days">0</strong>Hari</div>
+    <div><strong id="hours">0</strong>Jam</div>
+    <div><strong id="minutes">0</strong>Menit</div>
+    <div><strong id="seconds">0</strong>Detik</div>
+  </div>
+
+  <div class="details">
+    <h3>Akad Nikah</h3>
+    <p>[Hari, Tanggal]</p>
+    <p>[Jam Acara]</p>
+    <p>[Lokasi Pernikahan]</p>
+  </div>
+
+  <div class="details">
+    <h3>Resepsi</h3>
+    <p>[Hari, Tanggal]</p>
+    <p>[Jam Acara]</p>
+    <p>[Lokasi Pernikahan]</p>
+  </div>
+
+  <a class="action"
+     href="https://maps.google.com"
+     target="_blank">
+     Lihat Lokasi
+  </a>
+</section>
+
+<section class="gallery">
+  <p class="script">Our Memories</p>
+  <h2>Galeri Foto</h2>
+  <p>Kenangan indah perjalanan cinta kami.</p>
+  <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Foto pernikahan">
+  <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=700" alt="Kenangan pasangan">
+</section>
+
+<section>
+  <p class="script">Wedding Wishes</p>
+  <h2>Doa & Restu</h2>
+  <p>
+    Merupakan suatu kehormatan dan kebahagiaan
+    bagi kami apabila Bapak/Ibu/Saudara/i
+    berkenan hadir dan memberikan doa restu.
+  </p>
+</section>
+
+<footer>
+  <p>Terima Kasih</p>
+  <h2 style="color:#e5c994">Reza & Fuzi</h2>
+  <p>Made with love</p>
+  <p>A.R.D Digital Store</p>
+</footer>
+
+</main>
+
+<script>
+function openInvitation() {
+  document.getElementById('cover').style.display = 'none';
+  document.getElementById('invitation').style.display = 'block';
+}
+
+const weddingDate = new Date("2027-06-20T08:00:00").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  const days = Math.max(0, Math.floor(distance / 86400000));
+  const hours = Math.max(0, Math.floor((distance % 86400000) / 3600000));
+  const minutes = Math.max(0, Math.floor((distance % 3600000) / 60000));
+  const seconds = Math.max(0, Math.floor((distance % 60000) / 1000));
+
+  document.getElementById("days").innerText = days;
+  document.getElementById("hours").innerText = hours;
+  document.getElementById("minutes").innerText = minutes;
+  document.getElementById("seconds").innerText = seconds;
+}, 1000);
+</script>
+
+</body>
+</html>
